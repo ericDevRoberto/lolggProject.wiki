@@ -1,5 +1,7 @@
 ## Summoner Search:
 ### Route: https://br1.api.riotgames.com/lol/summoner/v4/summoners/by-name/{SUMMONER_NICK}?api_key={API_KEY}
+`SUMMONER_NICK` -> Name used in game
+
 response:
 ```
 {
