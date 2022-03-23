@@ -1,5 +1,4 @@
-## Matches Search:
-### Route: https://americas.api.riotgames.com/lol/match/v5/matches/by-puuid/{PUUI_ID}/ids?start=0&count={QUANTITY}&api_key={API_KEY}
+## Route: https://americas.api.riotgames.com/lol/match/v5/matches/by-puuid/{PUUI_ID}/ids?start=0&count={QUANTITY}&api_key={API_KEY}
 `PUUI_ID` -> get in body of Summoner Search endpoint.
 
 `QUANTITY` -> How many matches will get.
