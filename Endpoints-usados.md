@@ -13,7 +13,9 @@ resposta:
 }
 ```
 ## Dados Ranked
-### Rota: https://br1.api.riotgames.com/lol/league/v4/entries/by-summoner/6NA3OYSs7fOx3l3CGVCqCi7UD1JP95LEqFj5BuYcYxJa
+### Rota: https://br1.api.riotgames.com/lol/league/v4/entries/by-summoner/{ID}
+**OBS: Se não tiver dados da ranked vem 200 vazio**
+
 resposta:
 ```
 [
