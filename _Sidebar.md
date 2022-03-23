@@ -1,1 +1,1 @@
-[Endpoints](https://github.com/ericDevRoberto/lolggProject/wiki/Endpoints-usados)
+[Endpoints](https://github.com/ericDevRoberto/lolggProject/wiki/Endpoints)
