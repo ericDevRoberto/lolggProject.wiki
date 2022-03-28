@@ -1,6 +1,5 @@
 ## Ranked Data
-### Route: https://br1.api.riotgames.com/lol/league/v4/entries/by-summoner/{ID}
-
+### Route: https://br1.api.riotgames.com/lol/league/v4/entries/by-summoner/{ID}?api_key={API_KEY}
 `ID` -> get in body of [Summoner Search](https://github.com/ericDevRoberto/lolggProject/wiki/Search-Summoner) endpoint.
 
 **OBS: If summoner doesn't play ranked games the response will come empty `[]`.**
